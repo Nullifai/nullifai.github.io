@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Form submission preview | Creative Art Studio</title>
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #777;
+        padding: 0.45em;
+        text-align: left;
+      }
+      caption {
+        text-align: left;
+        font-weight: bold;
+        margin-bottom: 0.5em;
+      }
+      fieldset {
+        max-width: 38em;
+        margin: 1em 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Creative Art Studio: Form submission preview</h1>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a> |
+        <a href="workshop-schedule.html">Schedule</a> |
+        <a href="workshop-registration.html">Registration</a>
+      </nav>
+    </header>
+    <main>
+      <h2>Practice data only</h2>
+      <p>
+        This page reads the query string in this browser. Nothing is saved and
+        no class is booked.
+      </p>
+      <p>
+        GET puts the submitted name/value pairs in the address bar. The preview
+        script is provided; you do not need to write JavaScript for this
+        exercise.
+      </p>
+      <div id="result">
+        <p>
+          No data to show yet. Submit the form to see a preview. If JavaScript
+          is disabled, inspect the address bar instead.
+        </p>
+      </div>
+      <p><a href="workshop-registration.html">Return to the form</a></p>
+      <script src="preview.js"></script>
+    </main>
+    <footer><p>Creative Art Studio - classroom practice</p></footer>
+  </body>
+</html>
