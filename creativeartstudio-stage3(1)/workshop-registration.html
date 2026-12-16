@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Registration | Creative Art Studio</title>
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #777;
+        padding: 0.45em;
+        text-align: left;
+      }
+      caption {
+        text-align: left;
+        font-weight: bold;
+        margin-bottom: 0.5em;
+      }
+      fieldset {
+        max-width: 38em;
+        margin: 1em 0;
+      }
+      .note {
+        font-size: 0.875rem;
+        color: #444;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Workshop Registration</h1>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a> |
+        <a href="workshop-schedule.html">Schedule</a> |
+        <a href="art-media.html">Art media</a>
+      </nav>
+    </header>
+    <main>
+      <h2>Register for an art workshop</h2>
+      <p>
+        This is a classroom demo. Use a made-up name and email. No booking is
+        made.
+      </p>
+      <form action="preview.html" method="get" class="details-box">
+        <fieldset>
+          <legend>Your details</legend>
+          <p>
+            <label for="full-name">Full name (required)</label><br />
+            <input
+              type="text"
+              id="full-name"
+              name="fullname"
+              maxlength="60"
+              required
+            />
+          </p>
+          <p>
+            <label for="email">Email (required)</label><br />
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="phone">Phone (optional)</label><br />
+            <input type="tel" id="phone" name="phone" />
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Preferred session (choose one)</legend>
+          <p>
+            <input
+              type="radio"
+              id="morning"
+              name="session"
+              value="morning"
+              checked
+            />
+            <label for="morning">Morning</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="afternoon"
+              name="session"
+              value="afternoon"
+            />
+            <label for="afternoon">Afternoon</label>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Topics you enjoy (choose any)</legend>
+          <p>
+            <input type="checkbox" id="paint" name="interest" value="paint" />
+            <label for="paint">Painting</label>
+          </p>
+          <p>
+            <input type="checkbox" id="draw" name="interest" value="draw" />
+            <label for="draw">Drawing</label>
+          </p>
+          <p>
+            <input type="checkbox" id="craft" name="interest" value="craft" />
+            <label for="craft">Paper Crafts</label>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Your Workshop</legend>
+          <p>
+            <label for="class">Workshop (required)</label><br />
+            <select id="class" name="class" required>
+              <option value="">Choose a workshop</option>
+              <option value="paint">Painting</option>
+              <option value="draw">Drawing</option>
+              <option value="pot">Pottery</option>
+              <option value="craft">Paper Crafts</option>
+            </select>
+          </p>
+          <p>
+            <label for="people">Number of people (1-4, required)</label><br />
+            <input
+              type="number"
+              id="people"
+              name="people"
+              min="1"
+              max="4"
+              step="1"
+              value="2"
+              required
+            />
+          </p>
+          <p>
+            <label for="class-date">Preferred date (optional)</label><br />
+            <input type="date" id="class-date" name="date" />
+          </p>
+          <p>
+            <label for="notes"
+              >Questions for us (optional, maximum 300 characters)</label
+            ><br />
+            <textarea
+              id="notes"
+              name="notes"
+              rows="4"
+              cols="30"
+              maxlength="300"
+            ></textarea>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Plan your visit</legend>
+          <p>
+            <label for="time"
+              >Preferred arrival time (09:00-17:00, optional)</label
+            ><br />
+            <input
+              type="time"
+              id="time"
+              name="time"
+              min="09:00"
+              max="17:00"
+              step="900"
+            />
+            <span class="note"
+              >Choose a time in 15-minute steps. Final availability is sample
+              only.</span
+            >
+          </p>
+          <p>
+            <label for="who"> How did you hear about us? (optional)</label>
+            <br />
+            <input type="text" name="who" id="who" maxlength="60" />
+          </p>
+          <p>
+            <label for="exp">Experience level (required)</label><br />
+            <select name="exp" id="exp" required>
+              <option value="">Choose a level</option>
+              <option value="none">None</option>
+              <option value="begin">Novice</option>
+              <option value="">Intermediate</option>
+            </select>
+          </p>
+        </fieldset>
+        <input type="hidden" name="source" value="creativeartstudio-class" />
+        <p>
+          <button type="submit">Preview my request</button>
+          <button type="reset">Start over</button>
+        </p>
+      </form>
+    </main>
+    <footer><p>Creative Art Studio - classroom practice</p></footer>
+  </body>
+</html>
